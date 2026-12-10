@@ -312,6 +312,24 @@ const CV_DATA = {
 
   teaching: [
     {
+      role: "Director, Interventional Pulmonology",
+      institution: "Henry Ford Health",
+      period: "2023 – Present",
+      description: "Lead clinical operations, procedural strategy, and multidisciplinary program growth for Interventional Pulmonology across Henry Ford Health, advancing minimally invasive airway, pleural, and robotic bronchoscopy care."
+    },
+    {
+      role: "Medical Director, Lung Cancer Screening",
+      institution: "Henry Ford Health",
+      period: "2023 – Present",
+      description: "Manage a multi-system centralized lung cancer screening program with APPs, nurse navigators, and administrative staff to deliver seamless screening access for eligible patients and expeditiously manage concerning findings."
+    },
+    {
+      role: "Director, Advanced Therapeutic Procedures",
+      institution: "Henry Ford Health",
+      period: "2021 – 2024",
+      description: "Ensured operational productivity and effectiveness across operating room and interventional pulmonology therapeutic procedures, developed standardized protocols, and co-launched the BLVR program in 2019."
+    },
+    {
       role: "Resident Critical Care Conference Coordinator",
       institution: "Loma Linda University Medical Center",
       period: "Dec 2016 – Jul 2017",
