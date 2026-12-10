@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avi Cohen, MD — Interventional Pulmonology, Pulmonary Diseases &amp; Critical Care Medicine</title>
+  <meta name="description" content="Avi Cohen, MD — Senior Staff Physician at Henry Ford Hospital specializing in Interventional Pulmonology, Pulmonary Diseases, and Critical Care Medicine.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z' fill='%230b57d0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,300..600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <!-- Mobile Drawer Backdrop -->
+    <div class="rail-backdrop" id="rail-backdrop" aria-hidden="true"></div>
+
+    <!-- Fixed White Left Rail (nav-rail) -->
+    <aside class="nav-rail" aria-label="Primary navigation">
+      <div class="rail-top">
+        <div class="rail-top-row">
+          <button type="button" class="brand-mark" data-view-target="home" aria-label="Avi Cohen, MD Home">
+            <span class="brand-dot" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="#0b57d0"/>
+              </svg>
+            </span>
+            <span>Avi Cohen, MD</span>
+          </button>
+
+          <button type="button" class="btn-rail-toggle" id="btn-rail-collapse" aria-label="Collapse navigation rail" title="Collapse sidebar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <line x1="9" y1="4" x2="9" y2="20"/>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="rail-nav" aria-label="Sections">
+          <button type="button" class="nav-rail-item is-active" id="nav-home" data-view-target="home" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"/>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+            </svg>
+            <span>Overview</span>
+          </button>
+
+          <button type="button" class="nav-rail-item" id="nav-about" data-view-target="about">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"/>
+            </svg>
+            <span>About &amp; Training</span>
+          </button>
+
+          <button type="button" class="nav-rail-item" id="nav-services" data-view-target="services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4v16"/>
+              <path d="M4 12h16"/>
+              <circle cx="12" cy="12" r="9"/>
+            </svg>
+            <span>Clinical Services</span>
+          </button>
+
+          <button type="button" class="nav-rail-item" id="nav-scholarly" data-view-target="scholarly">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/>
+              <path d="M8 7h8"/>
+              <path d="M8 11h8"/>
+              <path d="M8 15h5"/>
+            </svg>
+            <span>Scholarly Work</span>
+          </button>
+
+          <button type="button" class="nav-rail-item" id="nav-teaching" data-view-target="teaching">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 9l10-5 10 5-10 5-10-5Z"/>
+              <path d="M6 11v5c0 1.8 2.7 3 6 3s6-1.2 6-3v-5"/>
+            </svg>
+            <span>Teaching &amp; Leadership</span>
+          </button>
+
+          <button type="button" class="nav-rail-item" id="nav-technology" data-view-target="technology">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="5" width="16" height="12" rx="2"/>
+              <path d="M8 21h8"/>
+              <path d="M12 17v4"/>
+            </svg>
+            <span>Technology &amp; AI</span>
+          </button>
+
+          <button type="button" class="nav-rail-item" id="nav-contact" data-view-target="contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+            <span>Contact</span>
+          </button>
+        </nav>
+
+        <div class="rail-notice">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span>Senior Staff Physician, <button type="button" class="rail-notice-link" data-view-target="about">Henry Ford Hospital</button></span>
+        </div>
+      </div>
+
+      <div class="rail-footer">
+        <div class="nav-location-footer">
+          <span class="location-dot" aria-hidden="true"></span>
+          <div>
+            <button type="button" class="location-name" data-view-target="about">Detroit, Michigan</button>
+            <span class="location-sub">Interventional Pulmonology</span>
+          </div>
+        </div>
+
+        <div class="rail-actions">
+          <button type="button" class="btn-primary-pill btn-rail-full" data-view-target="services" id="rail-btn-services">
+            Explore Procedures
+          </button>
+          <button type="button" class="btn-chip-pill btn-rail-full" data-action="print-cv" id="rail-btn-print">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9V3h12v6"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="7"/>
+            </svg>
+            <span>Print CV</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Warm Off-White Canvas -->
+    <div class="main-area" id="main-area">
+      <!-- Soft Sky-Blue Radial Glow Backdrop (canvas only, never behind rail) -->
+      <div class="glow-backdrop" aria-hidden="true"></div>
+
+      <!-- Top Bar (nav-top-bar) -->
+      <header class="nav-top-bar">
+        <div class="top-bar-left">
+          <button type="button" class="btn-rail-toggle rail-expand-btn" id="btn-rail-expand" aria-label="Open navigation rail" title="Open sidebar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <line x1="9" y1="4" x2="9" y2="20"/>
+            </svg>
+          </button>
+          <button type="button" class="top-bar-brand-collapsed" data-view-target="home">Avi Cohen, MD</button>
+        </div>
+
+        <div class="top-bar-right">
+          <div class="top-bar-links">
+            <button type="button" class="btn-text-link" data-view-target="about">About</button>
+            <button type="button" class="btn-text-link" data-view-target="services">Services</button>
+            <button type="button" class="btn-text-link" data-view-target="scholarly">Scholarly</button>
+          </div>
+          <div class="top-bar-pills">
+            <button type="button" class="btn-chip-pill" data-action="print-cv" id="top-btn-print">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Save CV</span>
+            </button>
+            <button type="button" class="btn-primary-pill" data-view-target="services" id="top-btn-services">
+              Procedures
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Views Container -->
+      <main class="views-container">
+
+        <!-- ================================================================
+             1. HOME / OVERVIEW VIEW
+             ================================================================ -->
+        <section class="view-panel view-home is-active" id="view-home" aria-label="Overview">
+          <div class="home-center">
+            <h1 class="hero-greeting">Avi Cohen, MD. Interventional Pulmonology &amp; Critical Care.</h1>
+            <p class="hero-subline">
+              Senior Staff Physician at Henry Ford Hospital in Detroit, combining minimally invasive airway expertise with clinical research and medical technology.
+            </p>
+
+            <!-- Floating White Prompt Search Pill (input-prompt) -->
+            <div class="prompt-shell">
+              <div class="input-prompt">
+                <button type="button" class="btn-icon-upload" aria-label="Search CV" title="Search CV" onclick="document.getElementById('home-search-input').focus()">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+                  </svg>
+                </button>
+
+                <input
+                  type="text"
+                  id="home-search-input"
+                  class="prompt-input"
+                  placeholder="Search procedures, publications, or lectures"
+                  autocomplete="off"
+                  aria-label="Search Dr. Avi Cohen's CV"
+                >
+
+                <select id="home-search-scope" class="btn-model-picker" aria-label="Filter search category">
+                  <option value="all">All</option>
+                  <option value="services">Services</option>
+                  <option value="publications">Publications</option>
+                  <option value="abstracts">Abstracts</option>
+                  <option value="lectures">Lectures</option>
+                  <option value="teaching">Teaching</option>
+                </select>
+
+                <button type="button" class="btn-icon-action" id="home-search-clear" aria-label="Clear search" title="Clear search">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Instant Search Results Drawer -->
+              <div class="search-results-panel" id="search-results-panel" role="region" aria-live="polite"></div>
+            </div>
+
+            <!-- Quick Suggestion Chips -->
+            <div class="quick-chips" aria-label="Quick topics">
+              <button type="button" class="quick-chip" data-query="Robotic">Robotic bronchoscopy</button>
+              <button type="button" class="quick-chip" data-query="Augmented reality">Augmented reality research</button>
+              <button type="button" class="quick-chip" data-query="Airway stenting">Airway stenting</button>
+              <button type="button" class="quick-chip" data-query="BLVR">Lung volume reduction</button>
+              <button type="button" class="quick-chip" data-jump-view="about">Fellowship &amp; training</button>
+            </div>
+
+            <!-- 4 Tall Rounded Portrait Visual Cards (card-image-template) -->
+            <div class="showcase-cards-row">
+              <button type="button" class="card-image-template" data-view-target="services">
+                <img src="assets/bronchoscopy.jpg" alt="Precision medical bronchoscope">
+                <div class="card-image-scrim"></div>
+                <div class="card-image-content">
+                  <div class="card-image-title">Clinical Services</div>
+                  <div class="card-image-caption">Diagnostic &amp; therapeutic airway care</div>
+                </div>
+              </button>
+
+              <button type="button" class="card-image-template" data-view-target="scholarly">
+                <img src="assets/airways.jpg" alt="Glass bronchial airway model">
+                <div class="card-image-scrim"></div>
+                <div class="card-image-content">
+                  <div class="card-image-title">Scholarly Work</div>
+                  <div class="card-image-caption">Publications, abstracts &amp; lectures</div>
+                </div>
+              </button>
+
+              <button type="button" class="card-image-template" data-view-target="teaching">
+                <img src="assets/medical-center.jpg" alt="Modern academic medical center atrium">
+                <div class="card-image-scrim"></div>
+                <div class="card-image-content">
+                  <div class="card-image-title">Teaching</div>
+                  <div class="card-image-caption">Ultrasound, simulation &amp; faculty</div>
+                </div>
+              </button>
+
+              <button type="button" class="card-image-template" data-view-target="technology">
+                <img src="assets/technology.jpg" alt="Optical glass prism refracting sky-blue light">
+                <div class="card-image-scrim"></div>
+                <div class="card-image-content">
+                  <div class="card-image-title">Technology &amp; AI</div>
+                  <div class="card-image-caption">Python, computer vision &amp; AR</div>
+                </div>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             2. ABOUT & TRAINING VIEW
+             ================================================================ -->
+        <section class="view-panel" id="view-about" aria-label="About and Training">
+          <div class="view-inner">
+            <header class="page-header">
+              <svg class="page-header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"/>
+              </svg>
+              <h2 class="page-title">About &amp; Training</h2>
+              <p class="page-subtitle">
+                Subspecialty-trained Interventional Pulmonologist dedicated to advanced airway, pleural, and critical care medicine.
+              </p>
+            </header>
+
+            <div class="about-split">
+              <article class="surface-card prose">
+                <h3 class="card-heading">Biography</h3>
+                <p>
+                  Avi Cohen, MD is a Senior Staff Physician at Henry Ford Hospital in Detroit, Michigan, specializing in Interventional Pulmonology, Pulmonary Diseases, and Critical Care Medicine.
+                </p>
+                <p>
+                  He completed his dedicated Interventional Pulmonology fellowship at Henry Ford Hospital—recognized as the busiest therapeutic airway center in the nation—building deep procedural expertise in complex benign and malignant diseases of the lungs, airways, and pleura.
+                </p>
+                <p>
+                  Dr. Cohen earned his medical degree from Ross University School of Medicine in 2012, completed his Internal Medicine residency and Chief Residency at the UCLA-affiliated Kern Medical Center in Bakersfield, California in 2015, and finished his Pulmonary Diseases and Critical Care Medicine fellowship at Loma Linda University in 2018.
+                </p>
+                <p>
+                  Beyond clinical care, his work is shaped by a longstanding passion for computer science, Python programming, artificial intelligence, computer vision, photography, and videography—helping him bring emerging technologies to the forefront of interventional pulmonology and procedural education.
+                </p>
+              </article>
+
+              <div>
+                <div class="showcase-frame">
+                  <img src="assets/medical-center.jpg" alt="Academic medical center architecture">
+                </div>
+                <p class="showcase-caption">Henry Ford Hospital · Detroit, Michigan</p>
+
+                <div class="surface-card" style="margin-top: 16px;">
+                  <h3 class="card-heading">Areas of Focus</h3>
+                  <div class="interest-pills">
+                    <span class="interest-pill">Interventional Pulmonology</span>
+                    <span class="interest-pill">Critical Care Medicine</span>
+                    <span class="interest-pill">Pulmonary Diseases</span>
+                    <span class="interest-pill">Robotic Bronchoscopy</span>
+                    <span class="interest-pill">Medical AI &amp; Vision</span>
+                    <span class="interest-pill">Python</span>
+                    <span class="interest-pill">Photography &amp; Video</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <article class="surface-card">
+              <h3 class="card-heading">Education &amp; Postgraduate Training</h3>
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <div>
+                    <div class="timeline-role">Interventional Pulmonology Fellowship</div>
+                    <div class="timeline-org">Henry Ford Health System · Detroit, Michigan</div>
+                  </div>
+                  <span class="timeline-year">Fellowship</span>
+                </div>
+
+                <div class="timeline-item">
+                  <div>
+                    <div class="timeline-role">Pulmonary Disease &amp; Critical Care Medicine Fellowship</div>
+                    <div class="timeline-org">Loma Linda University Health Center · Loma Linda, California</div>
+                  </div>
+                  <span class="timeline-year">2018</span>
+                </div>
+
+                <div class="timeline-item">
+                  <div>
+                    <div class="timeline-role">Internal Medicine Residency &amp; Chief Resident (PGY-3)</div>
+                    <div class="timeline-org">UCLA / Kern Medical Center · Bakersfield, California</div>
+                  </div>
+                  <span class="timeline-year">2015</span>
+                </div>
+
+                <div class="timeline-item">
+                  <div>
+                    <div class="timeline-role">Doctor of Medicine (MD)</div>
+                    <div class="timeline-org">Ross University School of Medicine</div>
+                  </div>
+                  <span class="timeline-year">2012</span>
+                </div>
+
+                <div class="timeline-item">
+                  <div>
+                    <div class="timeline-role">Bachelor of Science — Molecular, Cell &amp; Developmental Biology</div>
+                    <div class="timeline-org">University of California, Los Angeles (UCLA)</div>
+                  </div>
+                  <span class="timeline-year">Undergraduate</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             3. CLINICAL SERVICES VIEW
+             ================================================================ -->
+        <section class="view-panel" id="view-services" aria-label="Clinical Services">
+          <div class="view-inner">
+            <header class="page-header">
+              <svg class="page-header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v16"/>
+                <path d="M4 12h16"/>
+                <circle cx="12" cy="12" r="9"/>
+              </svg>
+              <h2 class="page-title">Clinical Services</h2>
+              <p class="page-subtitle">
+                Interventional Pulmonology uses minimally invasive, image-guided techniques to diagnose and treat complex benign and malignant diseases of the lungs, central airways, and pleura.
+              </p>
+            </header>
+
+            <div class="filter-pill-bar" role="tablist" aria-label="Filter clinical services">
+              <button type="button" class="filter-pill is-active" data-service-filter="all">All Services</button>
+              <button type="button" class="filter-pill" data-service-filter="diagnostic">Diagnostic Procedures</button>
+              <button type="button" class="filter-pill" data-service-filter="therapeutic">Therapeutic Interventions</button>
+              <button type="button" class="filter-pill" data-service-filter="diseases">Lung &amp; Pleural Diseases</button>
+            </div>
+
+            <div class="services-grid" id="services-grid"></div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             4. SCHOLARLY WORK VIEW
+             ================================================================ -->
+        <section class="view-panel" id="view-scholarly" aria-label="Scholarly Work">
+          <div class="view-inner">
+            <header class="page-header">
+              <svg class="page-header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/>
+                <path d="M8 7h8"/>
+                <path d="M8 11h8"/>
+                <path d="M8 15h5"/>
+              </svg>
+              <h2 class="page-title">Scholarly Work</h2>
+              <p class="page-subtitle">
+                Peer-reviewed publications, national conference abstracts, and invited lectures spanning interventional bronchoscopy, critical care, ultrasound, and augmented reality in medicine.
+              </p>
+            </header>
+
+            <div class="scholarly-controls">
+              <div class="filter-pill-bar" role="tablist" aria-label="Scholarly categories">
+                <button type="button" class="filter-pill is-active" data-scholarly-tab="publications">Publications (6)</button>
+                <button type="button" class="filter-pill" data-scholarly-tab="abstracts">Abstracts &amp; Presentations (11)</button>
+                <button type="button" class="filter-pill" data-scholarly-tab="lectures">Invited Lectures (4)</button>
+              </div>
+
+              <div class="inline-search-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"/>
+                  <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+                </svg>
+                <input type="text" id="scholarly-filter-input" placeholder="Filter citations..." aria-label="Filter scholarly work">
+              </div>
+            </div>
+
+            <div class="citation-list" id="scholarly-list"></div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             5. TEACHING & LEADERSHIP VIEW
+             ================================================================ -->
+        <section class="view-panel" id="view-teaching" aria-label="Teaching and Leadership">
+          <div class="view-inner">
+            <header class="page-header">
+              <svg class="page-header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 9l10-5 10 5-10 5-10-5Z"/>
+                <path d="M6 11v5c0 1.8 2.7 3 6 3s6-1.2 6-3v-5"/>
+              </svg>
+              <h2 class="page-title">Teaching &amp; Leadership</h2>
+              <p class="page-subtitle">
+                Dedicated to procedural mentorship, point-of-care ultrasound instruction, high-fidelity ICU simulation, and residency curriculum development.
+              </p>
+            </header>
+
+            <div class="teaching-grid" id="teaching-grid"></div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             6. TECHNOLOGY & AI VIEW
+             ================================================================ -->
+        <section class="view-panel" id="view-technology" aria-label="Technology and AI">
+          <div class="view-inner">
+            <header class="page-header">
+              <svg class="page-header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="5" width="16" height="12" rx="2"/>
+                <path d="M8 21h8"/>
+                <path d="M12 17v4"/>
+              </svg>
+              <h2 class="page-title">Technology &amp; Clinical Innovation</h2>
+              <p class="page-subtitle">
+                At the intersection of interventional pulmonology, computer science, and visual storytelling.
+              </p>
+            </header>
+
+            <div class="tech-feature-row">
+              <div class="surface-card prose">
+                <h3 class="card-heading">Bridging Medicine &amp; Computation</h3>
+                <p>
+                  Modern interventional pulmonology evolves alongside robotics, optical imaging, and real-time spatial navigation. Dr. Cohen's background in Python programming, artificial intelligence, and computer vision informs both his clinical practice and his published investigations into augmented reality-guided procedures.
+                </p>
+                <p>
+                  From evaluating smart-glass guidance during endotracheal intubation, central venous access, and percutaneous tracheostomy to utilizing robotic-assisted bronchoscopy, his focus remains grounded in measurable patient safety and procedural clarity.
+                </p>
+                <div style="margin-top: 20px;">
+                  <button type="button" class="btn-primary-pill btn-lg" data-view-target="scholarly">
+                    Read Published AR Research
+                  </button>
+                </div>
+              </div>
+
+              <div class="showcase-frame">
+                <img src="assets/technology.jpg" alt="Optical prism symbolizing computer vision and augmented reality">
+              </div>
+            </div>
+
+            <div class="tech-pillars">
+              <article class="tech-pillar-card">
+                <h3 class="tech-pillar-title">AI &amp; Computer Vision</h3>
+                <p class="tech-pillar-text">
+                  Exploring Python-based machine learning and visual analysis tools to support endoscopic interpretation, clinical workflows, and diagnostic precision.
+                </p>
+              </article>
+
+              <article class="tech-pillar-card">
+                <h3 class="tech-pillar-title">Augmented Reality in Procedures</h3>
+                <p class="tech-pillar-text">
+                  Co-authored peer-reviewed studies demonstrating how AR smart glasses improve checklist adherence and hands-free visualization in ICU simulation and tracheostomy.
+                </p>
+              </article>
+
+              <article class="tech-pillar-card">
+                <h3 class="tech-pillar-title">Photography &amp; Videography</h3>
+                <p class="tech-pillar-text">
+                  Applying visual craft, lighting, and optical discipline to medical documentation, procedural education, and creative photography outside the hospital.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             7. CONTACT VIEW — Intentionally Left Blank
+             ================================================================ -->
+        <section class="view-panel" id="view-contact" aria-label="Contact">
+          <div class="view-inner contact-blank-canvas">
+            <header class="page-header">
+              <h2 class="page-title">Contact</h2>
+            </header>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Single-Line Legal Footer (legal-footer) -->
+      <footer class="legal-footer">
+        © 2026 Avi Cohen, MD · Interventional Pulmonology, Pulmonary Diseases &amp; Critical Care Medicine
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
