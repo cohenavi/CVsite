@@ -166,6 +166,13 @@ const CV_DATA = {
 
   abstracts: [
     {
+      title: "That's Not a Tumor: Rare Finding of Tracheal Varices",
+      authors: "Priebe RA, MD; <strong>Cohen A, MD</strong>; Vummidi D, MD.",
+      venue: "CHEST Annual Meeting · Chicago, IL",
+      year: "Oct 2025",
+      eyebrow: "Poster Presentation"
+    },
+    {
       title: "Multisystem Langerhans Cell Histiocytosis With Recurrent Pleural Effusions: A Rare Pulmonary Manifestation",
       authors: "Shadid AM, MD; Major J, MD; <strong>Cohen A, MD</strong>.",
       venue: "CHEST Annual Meeting · Chicago, IL",

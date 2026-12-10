@@ -121,42 +121,45 @@ Interventional Pulmonology is a subspecialty that focuses on the use of minimall
 ### Abstracts & Presentations
 
 1. **Abstract Poster Presentation at CHEST Conference** — Chicago, IL (October 2025)
+   *That's Not a Tumor: Rare Finding of Tracheal Varices.*
+   Priebe Rebecca A MD, Cohen Avi MD, Vummidi Dharshan MD.
+2. **Abstract Poster Presentation at CHEST Conference** — Chicago, IL (October 2025)
    *Multisystem Langerhans Cell Histiocytosis With Recurrent Pleural Effusions: A Rare Pulmonary Manifestation.*
    Shadid Al Muthanna MD, Major Jonathan MD, Cohen Avi MD.
-2. **Abstract Poster Presentation at CHEST Conference** — Honolulu, HI (October 2023)
+3. **Abstract Poster Presentation at CHEST Conference** — Honolulu, HI (October 2023)
    *Pneumothorax Ex Vacuo in Bronchoscopic Lung Volume Reduction.*
    Priebe Rebecca MD, Cohen Avi MD, Peralta Angel Rolando MD, Kapadia Daniel V. MD.
-3. **Abstract Poster Presentation at CHEST Conference** — Toronto, Canada (November 2017)
+4. **Abstract Poster Presentation at CHEST Conference** — Toronto, Canada (November 2017)
    *Safety of Bronchoscopist-Directed Propofol Infusion During Endobronchial Ultrasound Bronchoscopy.*
    Cohen Avi MD, Ara Chrissian MD.
-4. **California Thoracic Society Conference** — Carmel, CA (January 2017)
+5. **California Thoracic Society Conference** — Carmel, CA (January 2017)
    *A Multi-Center Evaluation of a Disposable Catheter to Aid in Correct Positioning of the Endotracheal Tube after Intubation of Critically Ill Patients.*
    Cohen Avi MD, Tan Laren MD, Ramiz Fargo MD, James D. Anholm MD, Sahil Chopra MD, Chris Gasho MD, Jennifer Hansen MD, Cynthia Huang MD, Dafne Moretta MD, H. Bryant Nguyen MD.
-5. **California Thoracic Society Conference** — Carmel, CA (January 2017)
+6. **California Thoracic Society Conference** — Carmel, CA (January 2017)
    *IMPact of a Lung Ultrasound Course For Rheumatology Specialist (IMPACT-2).*
    Gasho Christopher MD, Chooljian David MD, Torralba Karina MD, Cohen Avi MD, Dinh Vi MD.
-6. **California Thoracic Society Conference** — Carmel, CA (January 2017)
+7. **California Thoracic Society Conference** — Carmel, CA (January 2017)
    *The Use of Augmented Reality Glasses in Intubation Simulation.*
    Cohen Avi MD, Thomas Jonathon BS, Almutairi Waleed RRT, Huang Cynthia MD, Terry Michael RRT, Alismail Abdullah RRT, Tan Laren MD.
-7. **California Thoracic Society Conference** — Carmel, CA (January 2017)
+8. **California Thoracic Society Conference** — Carmel, CA (January 2017)
    *The Use of Augmented Reality Glasses in Central Line Simulation.*
    Huang Cynthia MD, Thomas Jonathon BS, Cohen Avi MD, Almutairi Waleed RRT, Terry Michael RRT, Alismail Abdullah RRT, Tan Laren MD.
-8. **California Thoracic Society Conference** — Carmel, CA (January 2016)
+9. **California Thoracic Society Conference** — Carmel, CA (January 2016)
    *Ultrasonography Guided Diagnosis of a Diaphragmatic Defect Associated with a Percutaneous Hepatic Drain.*
    Cohen Avi MD, Tan Laren MD.
-9. **58th National Annual Cocci Study Group Conference** — Phoenix, AZ (April 2014)
-   *Pericardial Dissemination of Coccidioidomycosis, A Case Review Study.*
-   Cohen Avi MD, Heidari Arash MD, Royce Johnson MD, Justin Pearlman MD PhD, Sanchez Negin MS IV.
-10. **American College of Physicians Conference** — Marina Del Rey, CA (November 2013)
+10. **58th National Annual Cocci Study Group Conference** — Phoenix, AZ (April 2014)
+    *Pericardial Dissemination of Coccidioidomycosis, A Case Review Study.*
+    Cohen Avi MD, Heidari Arash MD, Royce Johnson MD, Justin Pearlman MD PhD, Sanchez Negin MS IV.
+11. **American College of Physicians Conference** — Marina Del Rey, CA (November 2013)
     *Cryptogenic Organizing Pneumonia with concomitant IgA nephropathy. A possible relationship between the pathophysiology?*
     Yaghoubian Shadi MD, Cohen Avi MD.
-11. **UCLA Solomon Scholar Research Conference** — June 2013
+12. **UCLA Solomon Scholar Research Conference** — June 2013
     *Tunneled Hemodialysis Catheter placement by Interventional Radiology vs. General Surgery: A Morbidity, Mortality, and Cost Analysis in a Community Hospital.*
     Cohen Avi MD, Sarani Saman MD, Yaghoubian Shadi MD, Heidari Arash MD, Benson Clayton MSIII, Khan Aazib MSIII, Chu Jason MSIII, Arabyan Mariam MSIII.
-12. **UCLA/Kern Medical Center Research Week** — March 2013
+13. **UCLA/Kern Medical Center Research Week** — March 2013
     *Voriconazole Induced Photodermatitis in Refractory CNS Coccidioidomycosis Patients: a Retrospective Descriptive Study.*
     Belay Abren MD, Heidari Arash MD, Cohen Avi MD.
-13. **UCLA/Kern Medical Center Research Week** — March 2013
+14. **UCLA/Kern Medical Center Research Week** — March 2013
     *Impact of Dobutamine Stress Echo versus Nuclear Medicine Cardiac Stress Testing at a Medium Sized Community Hospital.*
     Sahil Chopra MD, Pearlman Justin MD, Cohen Avi MD, Dao P MSIII, Khan A MSIII, Arabyan M MSIII, Arafeh M MSIII, Dajani L MSIII, Fellows Z MSIII, Phung T MSIII, Trinh R MSIII.
 
