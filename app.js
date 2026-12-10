@@ -65,46 +65,102 @@ const CV_DATA = {
 
   publications: [
     {
+      title: "Impact of intensive care unit versus general ward monitoring on length of stay in chronic obstructive pulmonary disease patients after bronchoscopic lung volume reduction",
+      authors: "Rabah AM, Jennings JH, Cherabuddi MR, Priebe RA, Hanania JF, <strong>Cohen A</strong>.",
+      venue: "Ann Thorac Med · 21(2):76–81 · PMID 42077224",
+      year: "2026",
+      eyebrow: "BLVR · Senior Author"
+    },
+    {
+      title: "Coronary Artery Calcification Identified on Lung Cancer Screening CT Scans: A Scoping Review",
+      authors: "Al-Antary N, Hirko KA, Cassidy-Bushrow AE, Zarins KR, Simoff MJ, Song T, <strong>Cohen A</strong>, Neslund-Dudas C.",
+      venue: "Chest · 168(3):719–736 · PMID 40254149",
+      year: "2025",
+      eyebrow: "Lung Cancer Screening"
+    },
+    {
+      title: "Bronchoscopic Lung Volume Reduction: Effect on Symptoms and Lung Function in Patients with Emphysema That Qualify for Lung Transplant",
+      authors: "Franco-Palacios D, Priebe R, Simanovski J, Allenspach L, Stagner L, Waynick L, Wang Y, Lu M, Desai S, Kapadia D, <strong>Cohen A</strong>.",
+      venue: "CHEST Pulmonary · 100117",
+      year: "2024",
+      eyebrow: "BLVR · Senior Author"
+    },
+    {
+      title: "Optimizing clinical outcomes for bronchoscopic lung volume reduction with Zephyr® valves",
+      authors: "Koster TD, Shah PL, Valipour A, Criner GJ, Herth FJF, Sue R, Hogarth DK, Martin RT, Mahajan AK, Alalawi R, Kopas L, <strong>Cohen A</strong>, Wood DE, Kurman J, Shargill NS, Dransfield M, Slebos DJ, Perch M.",
+      venue: "Respir Med · 227:107639 · PMID 38642906",
+      year: "2024",
+      eyebrow: "BLVR · Review"
+    },
+    {
+      title: "Bone Plug in the Bronchoscopic Management of Postoperative Bronchopleural Fistulas",
+      authors: "Duong DK, Debiane LG, <strong>Cohen A</strong>, Peralta AR, Diaz-Mendoza J, Simoff MJ.",
+      venue: "Ann Thorac Surg Short Rep · 2(3):427–431 · PMID 39790421",
+      year: "2024",
+      eyebrow: "Interventional Bronchoscopy"
+    },
+    {
+      title: "Artificial Intelligence Tool for Assessment of Indeterminate Pulmonary Nodules Detected with CT",
+      authors: "Kim RY, Oke JL, Pickup LC, Munden RF, Dotson TL, Bellinger CR, <strong>Cohen A</strong>, Simoff MJ, Massion PP, Filippini C, Gleeson FV, Vachani A.",
+      venue: "Radiology · 304(3):683–691 · PMID 35608444",
+      year: "2022",
+      eyebrow: "Artificial Intelligence"
+    },
+    {
+      title: "Predicting Lymph Node Metastasis in Non-small Cell Lung Cancer: Prospective External and Temporal Validation of the HAL and HOMER Models",
+      authors: "Martinez-Zayas G, Almeida FA, Yarmus L, Steinfort D, Lazarus DR, Simoff MJ, Saettele T, Murgu S, Dammad T, Duong DK, Mudambi L, Filner JJ, Molina S, Aravena C, Thiboutot J, Bonney A, Rueda AM, Debiane LG, Hogarth DK, Bedi H, Deffebach M, Sagar AS, Cicenia J, Yu DH, <strong>Cohen A</strong>, et al.",
+      venue: "Chest · 160(3):1108–1120 · PMID 33932466",
+      year: "2021",
+      eyebrow: "Lung Cancer Staging"
+    },
+    {
+      title: "Use of a covered self-expanding metal airway stent for severe dynamic collapse within a bronchial aortic graft conduit in a post-lung transplant patient",
+      authors: "Priebe R, Duong DK, Simoff MJ, Mendoza JD, Debiane L, Peralta AR, <strong>Cohen A</strong>.",
+      venue: "Respir Med Case Rep · 33:101392 · PMID 33786302",
+      year: "2021",
+      eyebrow: "Airway Stenting · Senior Author"
+    },
+    {
       title: "Precision and consistency of the passive leg raising maneuver for determining fluid responsiveness with bioreactance non-invasive cardiac output monitoring in critically ill patients and healthy volunteers",
-      authors: "Chopra S, Thompson J, Shahangian S, Thapamager S, Moretta D, Gasho C, <strong>Cohen A</strong>, Nguyen B.",
-      venue: "PLOS ONE · 14(9):e0222956",
+      authors: "Chopra S, Thompson J, Shahangian S, Thapamagar S, Moretta D, Gasho C, <strong>Cohen A</strong>, Nguyen HB.",
+      venue: "PLoS One · 14(9):e0222956 · PMID 31560711",
       year: "2019",
-      eyebrow: "Peer-Reviewed"
+      eyebrow: "Critical Care"
     },
     {
       title: "Augmented reality glasses improve adherence to evidence-based intubation practice",
-      authors: "Alismail A, Thomas J, Daher N, <strong>Cohen A</strong>, Almutairi W, Terry M, Huang C, Tan L.",
-      venue: "Advances in Medical Education and Practice · 10:279–286",
+      authors: "Alismail A, Thomas J, Daher NS, <strong>Cohen A</strong>, Almutairi W, Terry MH, Huang C, Tan LD.",
+      venue: "Adv Med Educ Pract · 10:279–286 · PMID 31191075",
       year: "2019",
       eyebrow: "Augmented Reality"
     },
     {
+      title: "Impact of a lung ultrasound course for rheumatology specialists (IMPACT-2)",
+      authors: "Gasho CJ, Torralba KD, Chooljian DM, <strong>Cohen A</strong>, Dinh VA.",
+      venue: "Clin Exp Rheumatol · 37(3):380–384 · PMID 30183605",
+      year: "2019",
+      eyebrow: "Lung Ultrasound"
+    },
+    {
       title: "Augmented Reality-Assisted Percutaneous Dilatational Tracheostomy in Critically Ill Patients With Chronic Respiratory Disease",
       authors: "Gan A, <strong>Cohen A</strong>, Tan L.",
-      venue: "Journal of Intensive Care Medicine · 34(2):153–155",
+      venue: "J Intensive Care Med · 34(2):153–155 · PMID 30079789",
       year: "2019",
       eyebrow: "Augmented Reality"
     },
     {
       title: "A multi-center evaluation of a disposable catheter to aid in correct positioning of the endotracheal tube after intubation in critically ill patients",
-      authors: "<strong>Cohen A</strong>, Tan L, Fargo R, et al.",
-      venue: "Journal of Critical Care · 48:222–227",
+      authors: "<strong>Cohen A</strong>, Tan L, Fargo R, Anholm JD, Gasho C, Yaqub K, Chopra S, Hansen J, Huang C, Moretta D, Washburn D, Bryant Nguyen H.",
+      venue: "J Crit Care · 48:222–227 · PMID 30243202",
       year: "2018",
       eyebrow: "First Author"
     },
     {
       title: "The use of augmented reality glasses in central line simulation: \"see one, simulate many, do one competently, and teach everyone\"",
-      authors: "Huang CY, Thomas JB, Alismail A, <strong>Cohen A</strong>, et al.",
-      venue: "Advances in Medical Education and Practice · 9:357–363",
+      authors: "Huang CY, Thomas JB, Alismail A, <strong>Cohen A</strong>, Almutairi W, Daher NS, Terry MH, Tan LD.",
+      venue: "Adv Med Educ Pract · 9:357–363 · PMID 29785148",
       year: "2018",
       eyebrow: "Simulation"
-    },
-    {
-      title: "Impact of a lung ultrasound course for rheumatology specialists (IMPACT-2)",
-      authors: "Gasho CJ, Torralba KD, Chooljian DM, <strong>Cohen A</strong>, Dinh VA.",
-      venue: "Clinical and Experimental Rheumatology",
-      year: "2018",
-      eyebrow: "Lung Ultrasound"
     }
   ],
 
