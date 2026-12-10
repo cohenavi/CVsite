@@ -336,10 +336,12 @@ const floatingTopBtn = document.getElementById("floating-top-btn");
 const mobileNavToggle = document.getElementById("nav-mobile-toggle");
 const mobileNavDrawer = document.getElementById("mobile-nav-drawer");
 
-announcementClose.addEventListener("click", () => {
-  announcementBar.classList.add("is-hidden");
-  siteHeader.classList.add("no-announce");
-});
+if (announcementClose && announcementBar) {
+  announcementClose.addEventListener("click", () => {
+    announcementBar.classList.add("is-hidden");
+    siteHeader.classList.add("no-announce");
+  });
+}
 
 function handleScroll() {
   const y = window.scrollY;
