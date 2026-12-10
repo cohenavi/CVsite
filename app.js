@@ -166,6 +166,20 @@ const CV_DATA = {
 
   abstracts: [
     {
+      title: "Multisystem Langerhans Cell Histiocytosis With Recurrent Pleural Effusions: A Rare Pulmonary Manifestation",
+      authors: "Shadid AM, MD; Major J, MD; <strong>Cohen A, MD</strong>.",
+      venue: "CHEST Annual Meeting · Chicago, IL",
+      year: "Oct 2025",
+      eyebrow: "Poster Presentation"
+    },
+    {
+      title: "Pneumothorax Ex Vacuo in Bronchoscopic Lung Volume Reduction",
+      authors: "Priebe R, MD; <strong>Cohen A, MD</strong>; Peralta AR, MD; Kapadia DV, MD.",
+      venue: "CHEST Annual Meeting · Honolulu, HI",
+      year: "Oct 2023",
+      eyebrow: "Poster Presentation"
+    },
+    {
       title: "Safety of Bronchoscopist-Directed Propofol Infusion During Endobronchial Ultrasound Bronchoscopy",
       authors: "<strong>Cohen A, MD</strong>; Chrissian A, MD.",
       venue: "CHEST Annual Meeting · Toronto, Canada",
