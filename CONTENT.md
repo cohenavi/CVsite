@@ -156,13 +156,17 @@ Interventional Pulmonology is a subspecialty that focuses on the use of minimall
 
 ### Invited Lectures
 
-1. **Virtual Meeting — Detroit, Michigan (July 2020)**
+1. **The Dearborn Inn — Dearborn, Michigan (November 2026)**
+   4th Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium – Lung Cancer Screening - Updates
+2. **The Henry Hotel — Dearborn, Michigan (November 2025)**
+   3rd Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium – Lung Cancer Screening - Successful Story of a Centralized Program
+3. **Virtual Meeting — Detroit, Michigan (July 2020)**
    Michigan Bronchoscopy and Pleura Fellow Boot Camp – Sedation in Bronchoscopy
-2. **University of California — Irvine, California (April 2019)**
+4. **University of California — Irvine, California (April 2019)**
    Lung Cancer Screening – How to implement a successful program
-3. **VA Loma Linda Healthcare System — Loma Linda, California (May 2018)**
+5. **VA Loma Linda Healthcare System — Loma Linda, California (May 2018)**
    Pulmonary Embolisms – An evidence based update on approach to Submassive PE
-4. **MD Anderson Cancer Center — Houston, Texas (November 2017)**
+6. **MD Anderson Cancer Center — Houston, Texas (November 2017)**
    A Review of Bronchoscopic Lung Volume Reduction
 
 ### Teaching Experience

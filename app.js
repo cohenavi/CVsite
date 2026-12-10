@@ -246,6 +246,20 @@ const CV_DATA = {
 
   lectures: [
     {
+      title: "Lung Cancer Screening - Updates",
+      authors: "4th Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium",
+      venue: "The Dearborn Inn · Dearborn, Michigan",
+      year: "Nov 2026",
+      eyebrow: "Invited Lecture"
+    },
+    {
+      title: "Lung Cancer Screening - Successful Story of a Centralized Program",
+      authors: "3rd Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium",
+      venue: "The Henry Hotel · Dearborn, Michigan",
+      year: "Nov 2025",
+      eyebrow: "Invited Lecture"
+    },
+    {
       title: "Sedation in Bronchoscopy",
       authors: "Michigan Bronchoscopy and Pleura Fellow Boot Camp",
       venue: "Virtual Meeting · Detroit, Michigan",
