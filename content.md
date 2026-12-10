@@ -190,9 +190,8 @@ Interventional Pulmonology is a subspecialty that focuses on the use of minimall
 
 ## Contact
 
-> **Note:** The Contact link on the existing site (`/?page_id=32` / `/contact/`) currently returns a 404 page, and no email, phone, social links, or downloadable CV PDF were present on the live site. Add updated contact details below when ready:
-
-- **Email:** _[TBD]_
-- **Institution / Clinic Address:** _[TBD]_
-- **Phone / Office:** _[TBD]_
-- **Social / Professional Links (LinkedIn, PubMed, Google Scholar, GitHub, etc.):** _[TBD]_
+- **Institution:** Henry Ford Hospital
+- **Phone:** 313-916-0883
+- **Address:** 2799 W Grand Blvd, Pulmonary K-17, Detroit, MI 48202
+- **Henry Ford Physician Directory:** https://www.henryford.com/physician-directory/c/cohen-avi
+- **Doximity:** https://www.doximity.com/pub/avi-cohen-md

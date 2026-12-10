@@ -1342,12 +1342,83 @@ img {
 }
 
 /* ==========================================================================
-   Contact Section — Intentionally Left Blank
+   Contact Section — Clinical Office & Professional Directories
    ========================================================================== */
 
-.contact-blank-section {
+.contact-section {
   background-color: var(--color-canvas);
-  padding: var(--space-section) 0 112px;
+  padding: var(--space-section) 0 80px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  background-color: var(--color-canvas-soft);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-xxl);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+
+.contact-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.6px;
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+.contact-address {
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.32px;
+  color: var(--color-graphite);
+}
+
+.contact-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: var(--space-md);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.32px;
+  color: var(--color-primary);
+}
+
+.contact-phone-link:hover {
+  text-decoration: underline;
+}
+
+.contact-links-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.contact-note {
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: -0.28px;
+  color: var(--color-ink-secondary);
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ==========================================================================
