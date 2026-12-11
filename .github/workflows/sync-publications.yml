@@ -1,0 +1,65 @@
+name: Sync NCBI Publications
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run on the 1st of every month at 12:00 UTC
+    - cron: "0 12 1 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync publications from NCBI My Bibliography
+        run: python3 scripts/sync_publications.py
+
+      - name: Validate app.js syntax
+        run: node --check app.js
+
+      - name: Create or update Pull Request if publications changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No publication changes detected."
+            exit 0
+          fi
+
+          BRANCH="sync/ncbi-publications"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add PUBLICATIONS.md app.js index.html
+          git commit -m "Sync publications from NCBI My Bibliography"
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$EXISTING_PR" ]; then
+            echo "Updated existing PR #$EXISTING_PR"
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "Sync publications from NCBI My Bibliography" \
+              --body "Automated sync from [NCBI My Bibliography](https://www.ncbi.nlm.nih.gov/myncbi/1lUZy2uCOymkh/bibliography/public/).
+
+          Updated files:
+          - \`PUBLICATIONS.md\`
+          - \`app.js\` (\`CV_DATA.publications\`)
+          - \`index.html\` (publication counts & cache-buster)
+
+          After reviewing and merging this PR, run **Actions → Deploy to GitHub Pages** to publish the update."
+          fi

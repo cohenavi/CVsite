@@ -135,6 +135,13 @@ const CV_DATA = {
       eyebrow: "Augmented Reality"
     },
     {
+      title: "A multi-center evaluation of a disposable catheter to aid in correct positioning of the endotracheal tube after intubation in critically ill patients",
+      authors: "<strong>Cohen A</strong>, Tan L, Fargo R, Anholm JD, Gasho C, Yaqub K, Chopra S, Hansen J, Huang C, Moretta D, Washburn D, Bryant Nguyen H.",
+      venue: "J Crit Care · 48:222–227 · PMID 30243202",
+      year: "2018",
+      eyebrow: "First Author"
+    },
+    {
       title: "Impact of a lung ultrasound course for rheumatology specialists (IMPACT-2)",
       authors: "Gasho CJ, Torralba KD, Chooljian DM, <strong>Cohen A</strong>, Dinh VA.",
       venue: "Clin Exp Rheumatol · 37(3):380–384 · PMID 30183605",
@@ -147,13 +154,6 @@ const CV_DATA = {
       venue: "J Intensive Care Med · 34(2):153–155 · PMID 30079789",
       year: "2019",
       eyebrow: "Augmented Reality"
-    },
-    {
-      title: "A multi-center evaluation of a disposable catheter to aid in correct positioning of the endotracheal tube after intubation in critically ill patients",
-      authors: "<strong>Cohen A</strong>, Tan L, Fargo R, Anholm JD, Gasho C, Yaqub K, Chopra S, Hansen J, Huang C, Moretta D, Washburn D, Bryant Nguyen H.",
-      venue: "J Crit Care · 48:222–227 · PMID 30243202",
-      year: "2018",
-      eyebrow: "First Author"
     },
     {
       title: "The use of augmented reality glasses in central line simulation: \"see one, simulate many, do one competently, and teach everyone\"",
