@@ -13,9 +13,10 @@
    *Chest*. 2025 Sep;168(3):719-736.
    DOI: `10.1016/j.chest.2025.03.031` · PMID: [40254149](https://pubmed.ncbi.nlm.nih.gov/40254149/)
 
-3. **Bronchoscopic Lung Volume Reduction: Effect on Symptoms and Lung Function in Patients with Emphysema That Qualify for Lung Transplant.**
-   Franco-Palacios D, Priebe R, Simanovski J, Allenspach L, Stagner L, Waynick L, Wang Y, Lu M, Desai S, Kapadia D, **Cohen A**.
-   *CHEST Pulmonary*. 2024 Nov;100117.
+3. **Bronchoscopic Lung Volume Reduction: Effect on Symptoms and Lung Function in Patients With Emphysema Who Qualify for Lung Transplant.**
+   Franco-Palacios DJ, Priebe R, Simanovski J, Allenspach LL, Stagner L, Waynick LK, Wang Y, Lu M, Desai S, Kapadia D, **Cohen A**.
+   *CHEST Pulm*. 2025 Jun;3(2):100117.
+   DOI: `10.1016/j.chpulm.2024.100117` · PMID: [42548340](https://pubmed.ncbi.nlm.nih.gov/42548340/) · PMCID: `PMC13417572`
 
 4. **Optimizing clinical outcomes for bronchoscopic lung volume reduction with Zephyr® valves.**
    Koster TD, Shah PL, Valipour A, Criner GJ, Herth FJF, Sue R, Hogarth DK, Martin RT, Mahajan AK, Alalawi R, Kopas L, **Cohen A**, Wood DE, Kurman J, Shargill NS, Dransfield M, Slebos DJ, Perch M.

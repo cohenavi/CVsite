@@ -79,10 +79,10 @@ const CV_DATA = {
       eyebrow: "Lung Cancer Screening"
     },
     {
-      title: "Bronchoscopic Lung Volume Reduction: Effect on Symptoms and Lung Function in Patients with Emphysema That Qualify for Lung Transplant",
-      authors: "Franco-Palacios D, Priebe R, Simanovski J, Allenspach L, Stagner L, Waynick L, Wang Y, Lu M, Desai S, Kapadia D, <strong>Cohen A</strong>.",
-      venue: "CHEST Pulmonary · 100117",
-      year: "2024",
+      title: "Bronchoscopic Lung Volume Reduction: Effect on Symptoms and Lung Function in Patients With Emphysema Who Qualify for Lung Transplant",
+      authors: "Franco-Palacios DJ, Priebe R, Simanovski J, Allenspach LL, Stagner L, Waynick LK, Wang Y, Lu M, Desai S, Kapadia D, <strong>Cohen A</strong>.",
+      venue: "CHEST Pulm · 3(2):100117 · PMID 42548340",
+      year: "2025",
       eyebrow: "BLVR · Senior Author"
     },
     {
