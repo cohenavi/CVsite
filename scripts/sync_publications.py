@@ -73,7 +73,7 @@ def parse_citations_from_html(raw_html: str) -> list[dict]:
         pmcid_m = re.search(r"PubMed\s+Central\s+PMCID:\s*(PMC\d+)", clean_spaces(block))
         pmcid = pmcid_m.group(1) if pmcid_m else ""
 
-        doi_m = re.search(r"doi:\s*([^\s]+?)(?:\.|\s|$)", clean_spaces(block), re.I)
+        doi_m = re.search(r"doi:\s*(\S+)", clean_spaces(block), re.I)
         doi = doi_m.group(1).rstrip(".") if doi_m else ""
 
         text = clean_spaces(block)
@@ -101,9 +101,25 @@ def parse_citations_from_html(raw_html: str) -> list[dict]:
             journal = rest
             details = ""
 
-        # Year
-        ym = re.search(r"\b(20\d{2}|19\d{2})\b", details)
+        # Year & Month (from print/collection date before ';')
+        date_part = details.split(";", 1)[0]
+        ym = re.search(r"\b(20\d{2}|19\d{2})\b", date_part) or re.search(
+            r"\b(20\d{2}|19\d{2})\b", details
+        )
         year = ym.group(1) if ym else ""
+
+        month_map = {
+            "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+            "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+        }
+        month = 0
+        mm = re.search(
+            r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b",
+            date_part,
+            re.I,
+        )
+        if mm:
+            month = month_map[mm.group(1).lower()]
 
         # Short volume/issue/pages (before doi/Epub/eCollection/PubMed)
         short_details = re.split(
@@ -122,6 +138,7 @@ def parse_citations_from_html(raw_html: str) -> list[dict]:
                 "details": short_details,
                 "vol_pages": vol_pages,
                 "year": year,
+                "month": month,
                 "doi": doi,
                 "pmid": pmid,
                 "pmcid": pmcid,
@@ -141,6 +158,15 @@ def fetch_all_citations() -> list[dict]:
         page_html = fetch_html(f"{NCBI_URL}?page={page}")
         all_citations.extend(parse_citations_from_html(page_html))
 
+    # Sort strictly newest to oldest by (year, month, pmid)
+    all_citations.sort(
+        key=lambda c: (
+            int(c["year"]) if c["year"].isdigit() else 0,
+            c["month"],
+            int(c["pmid"]) if c["pmid"].isdigit() else 0,
+        ),
+        reverse=True,
+    )
     return all_citations
 
 
