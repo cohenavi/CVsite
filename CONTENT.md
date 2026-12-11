@@ -167,18 +167,28 @@ Interventional Pulmonology is a subspecialty that focuses on the use of minimall
 
 1. **The Dearborn Inn — Dearborn, Michigan (November 2026)**
    4th Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium – Lung Cancer Screening - Updates
-2. **The Henry Hotel — Dearborn, Michigan (November 2025)**
+2. **Henry Ford Health — Detroit, Michigan (July 2026)**
+   Henry Ford Health Pulmonary and Critical Care Boot Camp – Sedation in Bronchoscopy; hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows
+3. **The Henry Hotel — Dearborn, Michigan (November 2025)**
    3rd Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium – Lung Cancer Screening - Successful Story of a Centralized Program
-3. **JW Marriott — Austin, Texas (August 2025)**
+4. **JW Marriott — Austin, Texas (August 2025)**
    8th Annual Conference of the American Association for Bronchology and Interventional Pulmonology (AABIP 2025) – Bilateral BLVR – Who, What, Where, When, How?
-4. **Virtual Meeting — Detroit, Michigan (July 2020)**
-   Michigan Bronchoscopy and Pleura Fellow Boot Camp – Sedation in Bronchoscopy
-5. **University of California — Irvine, California (April 2019)**
-   Lung Cancer Screening – How to implement a successful program
-6. **VA Loma Linda Healthcare System — Loma Linda, California (May 2018)**
-   Pulmonary Embolisms – An evidence based update on approach to Submassive PE
-7. **MD Anderson Cancer Center — Houston, Texas (November 2017)**
-   A Review of Bronchoscopic Lung Volume Reduction
+5. **Henry Ford Health — Detroit, Michigan (July 2025)**
+   Henry Ford Health Pulmonary and Critical Care Boot Camp – Sedation in Bronchoscopy; hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows
+6. **Henry Ford Health — Detroit, Michigan (July 2023)**
+   Henry Ford Health Pulmonary and Critical Care Boot Camp – Sedation in Bronchoscopy; hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows
+7. **Henry Ford Health — Detroit, Michigan (July 2022)**
+   Henry Ford Health Pulmonary and Critical Care Boot Camp – Sedation in Bronchoscopy; hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows
+8. **Henry Ford Health — Detroit, Michigan (July 2021)**
+   Henry Ford Health Pulmonary and Critical Care Boot Camp – Sedation in Bronchoscopy; hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows
+9. **Virtual Meeting — Detroit, Michigan (July 2020)**
+   Henry Ford Health Pulmonary and Critical Care Boot Camp – Sedation in Bronchoscopy; hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows
+10. **University of California — Irvine, California (April 2019)**
+    Lung Cancer Screening – How to implement a successful program
+11. **VA Loma Linda Healthcare System — Loma Linda, California (May 2018)**
+    Pulmonary Embolisms – An evidence based update on approach to Submassive PE
+12. **MD Anderson Cancer Center — Houston, Texas (November 2017)**
+    A Review of Bronchoscopic Lung Volume Reduction
 
 ### Teaching Experience
 

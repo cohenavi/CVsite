@@ -274,6 +274,13 @@ const CV_DATA = {
       eyebrow: "Invited Lecture"
     },
     {
+      title: "Sedation in Bronchoscopy",
+      authors: "Henry Ford Health Pulmonary and Critical Care Boot Camp · Hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows",
+      venue: "Henry Ford Health · Detroit, Michigan",
+      year: "Jul 2026",
+      eyebrow: "Invited Faculty"
+    },
+    {
       title: "Lung Cancer Screening - Successful Story of a Centralized Program",
       authors: "3rd Annual Henry Ford Cancer Thoracic Multidisciplinary Symposium",
       venue: "The Henry Hotel · Dearborn, Michigan",
@@ -289,7 +296,35 @@ const CV_DATA = {
     },
     {
       title: "Sedation in Bronchoscopy",
-      authors: "Michigan Bronchoscopy and Pleura Fellow Boot Camp",
+      authors: "Henry Ford Health Pulmonary and Critical Care Boot Camp · Hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows",
+      venue: "Henry Ford Health · Detroit, Michigan",
+      year: "Jul 2025",
+      eyebrow: "Invited Faculty"
+    },
+    {
+      title: "Sedation in Bronchoscopy",
+      authors: "Henry Ford Health Pulmonary and Critical Care Boot Camp · Hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows",
+      venue: "Henry Ford Health · Detroit, Michigan",
+      year: "Jul 2023",
+      eyebrow: "Invited Faculty"
+    },
+    {
+      title: "Sedation in Bronchoscopy",
+      authors: "Henry Ford Health Pulmonary and Critical Care Boot Camp · Hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows",
+      venue: "Henry Ford Health · Detroit, Michigan",
+      year: "Jul 2022",
+      eyebrow: "Invited Faculty"
+    },
+    {
+      title: "Sedation in Bronchoscopy",
+      authors: "Henry Ford Health Pulmonary and Critical Care Boot Camp · Hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows",
+      venue: "Henry Ford Health · Detroit, Michigan",
+      year: "Jul 2021",
+      eyebrow: "Invited Faculty"
+    },
+    {
+      title: "Sedation in Bronchoscopy",
+      authors: "Henry Ford Health Pulmonary and Critical Care Boot Camp · Hands-on simulation training in chest tubes, intubation, thoracentesis, and bronchoscopy for incoming Michigan fellows",
       venue: "Virtual Meeting · Detroit, Michigan",
       year: "Jul 2020",
       eyebrow: "Invited Faculty"
