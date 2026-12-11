@@ -1642,29 +1642,7 @@ img {
   }
 }
 
-/* Clickable PubMed Links & Referral Note */
-.citation-title-link {
-  color: inherit;
-  transition: color var(--transition-fast);
-}
-
-.citation-title-link:hover {
-  color: var(--color-primary);
-  text-decoration: underline;
-}
-
-.citation-pubmed-link {
-  font-size: 13px;
-  font-weight: 400;
-  letter-spacing: -0.24px;
-  color: var(--color-link-blue);
-  white-space: nowrap;
-}
-
-.citation-pubmed-link:hover {
-  text-decoration: underline;
-}
-
+/* Referral Note & Print-Only Scholarly Container */
 .contact-referral-note {
   margin-top: var(--space-md);
   padding-top: var(--space-md);

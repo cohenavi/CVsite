@@ -617,30 +617,15 @@ document.querySelectorAll("[data-jump-service]").forEach((link) => {
 let activeScholarlyTab = "publications";
 const scholarlySearchInput = document.getElementById("scholarly-search-input");
 
-function extractPmid(venue) {
-  const m = String(venue || "").match(/PMID\s+(\d+)/i);
-  return m ? m[1] : null;
-}
-
 function renderCitationRow(item) {
-  const pmid = item.pmid || extractPmid(item.venue);
-  const pubmedUrl = pmid ? `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` : null;
-  const titleHtml = pubmedUrl
-    ? `<a href="${pubmedUrl}" target="_blank" rel="noopener noreferrer" class="citation-title-link">${escapeHtml(item.title)}</a>`
-    : escapeHtml(item.title);
-  const pubmedBadge = pubmedUrl
-    ? `<a href="${pubmedUrl}" target="_blank" rel="noopener noreferrer" class="citation-pubmed-link">PubMed &rsaquo;</a>`
-    : "";
-
   return `
       <article class="citation-row">
         <div>
           <div class="citation-eyebrow-row">
             ${item.eyebrow ? `<span class="tier-eyebrow" style="margin-bottom:0">${escapeHtml(item.eyebrow)}</span>` : ""}
             <span class="citation-venue">${escapeHtml(item.venue)}</span>
-            ${pubmedBadge}
           </div>
-          <h3 class="citation-title">${titleHtml}</h3>
+          <h3 class="citation-title">${escapeHtml(item.title)}</h3>
           <p class="citation-authors">${item.authors}</p>
         </div>
         <div class="citation-year">${escapeHtml(item.year)}</div>
