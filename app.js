@@ -281,6 +281,13 @@ const CV_DATA = {
       eyebrow: "Invited Lecture"
     },
     {
+      title: "Bilateral BLVR – Who, What, Where, When, How?",
+      authors: "8th Annual Conference of the American Association for Bronchology and Interventional Pulmonology (AABIP 2025)",
+      venue: "JW Marriott · Austin, Texas",
+      year: "Aug 2025",
+      eyebrow: "Invited Lecture"
+    },
+    {
       title: "Sedation in Bronchoscopy",
       authors: "Michigan Bronchoscopy and Pleura Fellow Boot Camp",
       venue: "Virtual Meeting · Detroit, Michigan",
