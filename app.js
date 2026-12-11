@@ -314,13 +314,13 @@ const CV_DATA = {
     {
       role: "Director, Interventional Pulmonology",
       institution: "Henry Ford Health",
-      period: "2023 – Present",
+      period: "2024 – Present",
       description: "Lead clinical operations, procedural strategy, and multidisciplinary program growth for Interventional Pulmonology across Henry Ford Health, advancing minimally invasive airway, pleural, and robotic bronchoscopy care."
     },
     {
       role: "Medical Director, Lung Cancer Screening",
       institution: "Henry Ford Health",
-      period: "2023 – Present",
+      period: "2024 – Present",
       description: "Manage a multi-system centralized lung cancer screening program with APPs, nurse navigators, and administrative staff to deliver seamless screening access for eligible patients and expeditiously manage concerning findings."
     },
     {
