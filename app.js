@@ -617,6 +617,37 @@ document.querySelectorAll("[data-jump-service]").forEach((link) => {
 let activeScholarlyTab = "publications";
 const scholarlySearchInput = document.getElementById("scholarly-search-input");
 
+function extractPmid(venue) {
+  const m = String(venue || "").match(/PMID\s+(\d+)/i);
+  return m ? m[1] : null;
+}
+
+function renderCitationRow(item) {
+  const pmid = item.pmid || extractPmid(item.venue);
+  const pubmedUrl = pmid ? `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` : null;
+  const titleHtml = pubmedUrl
+    ? `<a href="${pubmedUrl}" target="_blank" rel="noopener noreferrer" class="citation-title-link">${escapeHtml(item.title)}</a>`
+    : escapeHtml(item.title);
+  const pubmedBadge = pubmedUrl
+    ? `<a href="${pubmedUrl}" target="_blank" rel="noopener noreferrer" class="citation-pubmed-link">PubMed &rsaquo;</a>`
+    : "";
+
+  return `
+      <article class="citation-row">
+        <div>
+          <div class="citation-eyebrow-row">
+            ${item.eyebrow ? `<span class="tier-eyebrow" style="margin-bottom:0">${escapeHtml(item.eyebrow)}</span>` : ""}
+            <span class="citation-venue">${escapeHtml(item.venue)}</span>
+            ${pubmedBadge}
+          </div>
+          <h3 class="citation-title">${titleHtml}</h3>
+          <p class="citation-authors">${item.authors}</p>
+        </div>
+        <div class="citation-year">${escapeHtml(item.year)}</div>
+      </article>
+    `;
+}
+
 function renderScholarly() {
   const listEl = document.getElementById("scholarly-rows");
   const query = scholarlySearchInput.value.trim().toLowerCase();
@@ -642,20 +673,28 @@ function renderScholarly() {
     return;
   }
 
-  listEl.innerHTML = filtered
+  listEl.innerHTML = filtered.map(renderCitationRow).join("");
+}
+
+function renderScholarlyPrintAll() {
+  const printEl = document.getElementById("scholarly-print-all");
+  if (!printEl) return;
+
+  const sections = [
+    { heading: `Peer-Reviewed Publications (${CV_DATA.publications.length})`, items: CV_DATA.publications },
+    { heading: `Abstracts & Presentations (${CV_DATA.abstracts.length})`, items: CV_DATA.abstracts },
+    { heading: `Invited Lectures (${CV_DATA.lectures.length})`, items: CV_DATA.lectures }
+  ];
+
+  printEl.innerHTML = sections
     .map(
-      (item) => `
-      <article class="citation-row">
-        <div>
-          <div class="citation-eyebrow-row">
-            ${item.eyebrow ? `<span class="tier-eyebrow" style="margin-bottom:0">${escapeHtml(item.eyebrow)}</span>` : ""}
-            <span class="citation-venue">${escapeHtml(item.venue)}</span>
-          </div>
-          <h3 class="citation-title">${escapeHtml(item.title)}</h3>
-          <p class="citation-authors">${item.authors}</p>
+      (sec) => `
+      <div class="print-scholarly-group">
+        <h3 class="print-subheading">${escapeHtml(sec.heading)}</h3>
+        <div class="citation-rows">
+          ${sec.items.map(renderCitationRow).join("")}
         </div>
-        <div class="citation-year">${escapeHtml(item.year)}</div>
-      </article>
+      </div>
     `
     )
     .join("");
@@ -676,6 +715,25 @@ document.querySelectorAll("[data-scholarly-tab]").forEach((btn) => {
 });
 
 scholarlySearchInput.addEventListener("input", renderScholarly);
+
+// Expand Clinical Services to "all" automatically during print, then restore
+let savedServiceTabBeforePrint = null;
+
+window.addEventListener("beforeprint", () => {
+  savedServiceTabBeforePrint = activeServiceTab;
+  if (activeServiceTab !== "all") {
+    activeServiceTab = "all";
+    renderServices();
+  }
+});
+
+window.addEventListener("afterprint", () => {
+  if (savedServiceTabBeforePrint && savedServiceTabBeforePrint !== activeServiceTab) {
+    activeServiceTab = savedServiceTabBeforePrint;
+    renderServices();
+  }
+  savedServiceTabBeforePrint = null;
+});
 
 // ==========================================================================
 // Teaching & Leadership Grid
@@ -700,4 +758,5 @@ function renderTeaching() {
 // Initialize
 renderServices();
 renderScholarly();
+renderScholarlyPrintAll();
 renderTeaching();
