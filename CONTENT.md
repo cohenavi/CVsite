@@ -111,12 +111,7 @@ Interventional Pulmonology is a subspecialty that focuses on the use of minimall
 
 ### Publications
 
-1. Chopra S, Thompson J, Shahangian S, Thapamager S, Moretta D, Gasho C, Cohen A, Nguyen B. Precision and consistency of the passive leg raising maneuver for determining fluid responsiveness with bioreactance non-invasive cardiac output monitoring in critically ill patients and healthy volunteers. *PLOS ONE*. 2019;14(9):e0222956.
-2. Cohen A, Tan L, Fargo R, et al. A multi-center evaluation of a disposable catheter to aid in correct positioning of the endotracheal tube after intubation in critically ill patients. *J Crit Care*. 2018;48:222-227.
-3. Alismail A, Thomas J, Daher N, Cohen A, Almutairir W, Terry M, Huang C, Tan L. Augmented reality glasses improve adherence to evidence-based intubation practice. *Adv Med Educ Pract*. 2019;10:279-286.
-4. Huang CY, Thomas JB, Alismail A, Cohen A, et al. The use of augmented reality glasses in central line simulation: "see one, simulate many, do one competently, and teach everyone". *Adv Med Educ Pract*. 2018;9:357-363.
-5. Gan A, Cohen A, Tan L. Augmented Reality-Assisted Percutaneous Dilatational Tracheostomy in Critically Ill Patients With Chronic Respiratory Disease. *J Intensive Care Med*. 2019;34(2):153–155.
-6. Gasho CJ, Torralba KD, Chooljian DM, Cohen A, Dinh VA. Impact of a lung ultrasound course for rheumatology specialists (IMPACT-2). *Clin Exp Rheumatol*. 2018.
+> See [PUBLICATIONS.md](PUBLICATIONS.md) for the complete, up-to-date list of peer-reviewed publications.
 
 ### Abstracts & Presentations
 
