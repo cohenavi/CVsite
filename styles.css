@@ -1772,6 +1772,7 @@ img {
 
   .print-cv-header {
     display: block !important;
+    text-align: center;
     padding: 8px 0 20px;
     border-bottom: 2px solid #262626;
     margin-bottom: 12px;
