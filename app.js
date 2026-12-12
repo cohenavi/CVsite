@@ -740,6 +740,28 @@ function renderTeaching() {
     .join("");
 }
 
+// ==========================================================================
+// Click-to-Play YouTube Video Facade (youtube-nocookie.com inline swap)
+// ==========================================================================
+
+document.querySelectorAll(".about-video-frame[data-youtube-id]").forEach((frame) => {
+  const trigger = frame.querySelector(".video-facade");
+  const videoId = frame.dataset.youtubeId;
+  if (!trigger || !videoId) return;
+
+  trigger.addEventListener("click", () => {
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0`;
+    iframe.title = "Introductory video — Avi Cohen, MD";
+    iframe.allow =
+      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.allowFullscreen = true;
+    frame.innerHTML = "";
+    frame.appendChild(iframe);
+  });
+});
+
 // Initialize
 renderServices();
 renderScholarly();

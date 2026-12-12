@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261211b">
+  <link rel="stylesheet" href="styles.css?v=20261212">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -292,8 +292,25 @@
           </div>
 
           <div>
-            <div class="about-photo-frame">
-              <img src="assets/medical-center.jpg" alt="Modern academic medical center atrium" loading="lazy">
+            <div class="about-video-frame" data-youtube-id="vmGoYBI_YLg">
+              <button type="button" class="video-facade" aria-label="Play introductory video of Dr. Avi Cohen">
+                <img
+                  src="https://i.ytimg.com/vi/vmGoYBI_YLg/maxresdefault.jpg"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/vmGoYBI_YLg/hqdefault.jpg';"
+                  alt="Introductory video — Avi Cohen, MD"
+                  loading="lazy"
+                >
+                <span class="video-facade-scrim" aria-hidden="true"></span>
+                <span class="video-play-btn" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="8,5 20,12 8,19"/>
+                  </svg>
+                </span>
+                <span class="video-facade-caption">
+                  <span class="video-facade-kicker">Introduction</span>
+                  <span class="video-facade-title">Meet Dr. Avi Cohen</span>
+                </span>
+              </button>
             </div>
 
             <div class="training-stack">
@@ -634,6 +651,6 @@
     </svg>
   </button>
 
-  <script src="app.js?v=20261211d"></script>
+  <script src="app.js?v=20261212"></script>
 </body>
 </html>

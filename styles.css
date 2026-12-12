@@ -910,19 +910,105 @@ img {
   flex-shrink: 0;
 }
 
-.about-photo-frame {
+.about-video-frame {
+  position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: var(--radius-none);
   margin-bottom: var(--space-xl);
-  background-color: var(--color-fog);
+  background-color: var(--color-media-black);
 }
 
-.about-photo-frame img {
+.video-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--color-media-black);
+  cursor: pointer;
+  text-align: left;
+}
+
+.video-facade img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 450ms cubic-bezier(0.2, 0, 0, 1), opacity var(--transition-fast);
+}
+
+.video-facade:hover img {
+  transform: scale(1.03);
+}
+
+.video-facade-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.22) 50%,
+    rgba(0, 0, 0, 0.08) 100%
+  );
+  pointer-events: none;
+}
+
+.video-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.video-facade:hover .video-play-btn {
+  background-color: var(--color-primary-hover);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.video-facade-caption {
+  position: absolute;
+  left: 20px;
+  bottom: 16px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.video-facade-kicker {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.24px;
+  color: var(--color-badge-orange);
+}
+
+.video-facade-title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.36px;
+  color: var(--color-on-primary);
+}
+
+.about-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* DJI 8px Option Cards for Education & Training */
@@ -1674,6 +1760,7 @@ img {
   .feature-link-band,
   .floating-top-btn,
   .site-footer,
+  .about-video-frame,
   .scholarly-toolbar,
   .comparison-tabs,
   #scholarly-rows {
