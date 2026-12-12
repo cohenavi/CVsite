@@ -1744,7 +1744,8 @@ img {
   font-weight: 600;
 }
 
-.print-only-scholarly {
+.print-only-scholarly,
+.print-cv-header {
   display: none;
 }
 
@@ -1763,8 +1764,34 @@ img {
   .about-video-frame,
   .scholarly-toolbar,
   .comparison-tabs,
-  #scholarly-rows {
+  #scholarly-rows,
+  #technology,
+  .contact-card-directories {
     display: none !important;
+  }
+
+  .print-cv-header {
+    display: block !important;
+    padding: 8px 0 20px;
+    border-bottom: 2px solid #262626;
+    margin-bottom: 12px;
+  }
+
+  .print-cv-name {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.96px;
+    color: #262626;
+  }
+
+  .print-cv-sub {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: -0.28px;
+    color: #595959;
+    margin-top: 6px;
   }
 
   .print-only-scholarly {
