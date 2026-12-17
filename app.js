@@ -65,6 +65,13 @@ const CV_DATA = {
 
   publications: [
     {
+      title: "The Safety and Durability of Bronchoscopic Lung Volume Reduction in Nonprimary Target Lobes",
+      authors: "Priebe R, Chard J, Kapadia D, Simoff M, <strong>Cohen A</strong>, Alnijoumi M.",
+      venue: "Journal of Bronchology & Interventional Pulmonology · 34(1)",
+      year: "2026",
+      eyebrow: "BLVR"
+    },
+    {
       title: "Impact of intensive care unit versus general ward monitoring on length of stay in chronic obstructive pulmonary disease patients after bronchoscopic lung volume reduction",
       authors: "Rabah AM, Jennings JH, Cherabuddi MR, Priebe RA, Hanania JF, <strong>Cohen A</strong>.",
       venue: "Ann Thorac Med · 21(2):76–81 · PMID 42077224",

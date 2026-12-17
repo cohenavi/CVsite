@@ -114,7 +114,7 @@ def parse_citations_from_html(raw_html: str) -> list[dict]:
         }
         month = 0
         mm = re.search(
-            r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b",
+            r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\b",
             date_part,
             re.I,
         )
