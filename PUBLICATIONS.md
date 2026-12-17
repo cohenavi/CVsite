@@ -4,9 +4,9 @@
 > Total: 15 peer-reviewed publications (newest to oldest)
 
 1. **The Safety and Durability of Bronchoscopic Lung Volume Reduction in Nonprimary Target Lobes.**
-   Priebe R, Chard J, Kapadia D, Simoff M, **Cohen A**, Alnijoumi M.
-   *Journal of Bronchology & Interventional Pulmonology*. 2026 December; 34(1).
-   DOI: `10.1097/LBR.0000000000001104`
+   Priebe RA, Chard JJ, Kapadia D, Simoff MJ, **Cohen A**, Alnijoumi M.
+   *J Bronchology Interv Pulmonol*. 2027 Jan; 34(1):e01104.
+   DOI: `10.1097/LBR.0000000000001104` · PMID: [43202542](https://pubmed.ncbi.nlm.nih.gov/43202542/)
 
 2. **Impact of intensive care unit versus general ward monitoring on length of stay in chronic obstructive pulmonary disease patients after bronchoscopic lung volume reduction.**
    Rabah AM, Jennings JH, Cherabuddi MR, Priebe RA, Hanania JF, **Cohen A**.

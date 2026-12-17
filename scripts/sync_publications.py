@@ -149,6 +149,72 @@ def parse_citations_from_html(raw_html: str) -> list[dict]:
     return citations
 
 
+def enrich_citation_from_pubmed(cit: dict) -> None:
+    """If an NCBI My Bibliography entry lacks a PMID but has a DOI, fill gaps via PubMed E-utilities."""
+    if cit["pmid"] or not cit["doi"]:
+        return
+    try:
+        doi_q = urllib.request.quote(f"{cit['doi']}[DOI]")
+        esearch_url = (
+            f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+            f"?db=pubmed&term={doi_q}&retmode=json"
+        )
+        ids = json.loads(fetch_html(esearch_url)).get("esearchresult", {}).get("idlist", [])
+        if not ids:
+            return
+        pmid = ids[0]
+        esummary_url = (
+            f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+            f"?db=pubmed&id={pmid}&retmode=json"
+        )
+        rec = json.loads(fetch_html(esummary_url)).get("result", {}).get(pmid)
+        if not rec:
+            return
+
+        cit["pmid"] = pmid
+        if rec.get("source"):
+            cit["journal"] = rec["source"]
+        if rec.get("authors"):
+            names = [a["name"] for a in rec["authors"] if a.get("name")]
+            if names:
+                cit["authors"] = ", ".join(names) + "."
+        if rec.get("title"):
+            cit["title"] = rec["title"].strip().rstrip(".")
+
+        pubdate = rec.get("pubdate", "")
+        ym = re.search(r"\b(20\d{2}|19\d{2})\b", pubdate)
+        if ym:
+            cit["year"] = ym.group(1)
+        month_map = {
+            "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+            "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+        }
+        mm = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\b", pubdate, re.I)
+        if mm:
+            cit["month"] = month_map[mm.group(1)[:3].lower()]
+            date_str = f"{cit['year']} {mm.group(1)[:3].title()}"
+        else:
+            date_str = cit["year"]
+
+        vol = rec.get("volume", "")
+        issue = rec.get("issue", "")
+        pages = rec.get("pages", "")
+        if not pages:
+            eloc_m = re.search(r"pii:\s*([^.\s]+)", rec.get("elocationid", ""), re.I)
+            if eloc_m:
+                pages = eloc_m.group(1)
+
+        vol_issue = f"{vol}({issue})" if vol and issue else vol
+        vol_pages = f"{vol_issue}:{pages}" if vol_issue and pages else (vol_issue or pages)
+        if vol_pages:
+            cit["vol_pages"] = vol_pages.replace("-", "–")
+            cit["details"] = f"{date_str}; {vol_pages}" if date_str else vol_pages
+        elif date_str:
+            cit["details"] = date_str
+    except Exception:
+        pass
+
+
 def fetch_all_citations() -> list[dict]:
     first_html = fetch_html(NCBI_URL)
     total_pages = parse_page_count(first_html)
@@ -157,6 +223,9 @@ def fetch_all_citations() -> list[dict]:
     for page in range(2, total_pages + 1):
         page_html = fetch_html(f"{NCBI_URL}?page={page}")
         all_citations.extend(parse_citations_from_html(page_html))
+
+    for cit in all_citations:
+        enrich_citation_from_pubmed(cit)
 
     # Sort strictly newest to oldest by (year, month, pmid)
     all_citations.sort(

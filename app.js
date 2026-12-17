@@ -66,9 +66,9 @@ const CV_DATA = {
   publications: [
     {
       title: "The Safety and Durability of Bronchoscopic Lung Volume Reduction in Nonprimary Target Lobes",
-      authors: "Priebe R, Chard J, Kapadia D, Simoff M, <strong>Cohen A</strong>, Alnijoumi M.",
-      venue: "Journal of Bronchology & Interventional Pulmonology · 34(1)",
-      year: "2026",
+      authors: "Priebe RA, Chard JJ, Kapadia D, Simoff MJ, <strong>Cohen A</strong>, Alnijoumi M.",
+      venue: "J Bronchology Interv Pulmonol · 34(1):e01104 · PMID 43202542",
+      year: "2027",
       eyebrow: "BLVR"
     },
     {
