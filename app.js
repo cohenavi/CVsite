@@ -72,6 +72,13 @@ const CV_DATA = {
       eyebrow: "BLVR · Senior Author"
     },
     {
+      title: "The Safety and Durability of Bronchoscopic Lung Volume Reduction in Nonprimary Target Lobes",
+      authors: "Priebe R, Chard J, Kapadia D, Simoff M, <strong>Cohen A</strong>, Alnijoumi M.",
+      venue: "Journal of Bronchology & Interventional Pulmonology · 34(1)",
+      year: "2026",
+      eyebrow: "BLVR"
+    },
+    {
       title: "Coronary Artery Calcification Identified on Lung Cancer Screening CT Scans: A Scoping Review",
       authors: "Al-Antary N, Hirko KA, Cassidy-Bushrow AE, Zarins KR, Simoff MJ, Song T, <strong>Cohen A</strong>, Neslund-Dudas C.",
       venue: "Chest · 168(3):719–736 · PMID 40254149",
